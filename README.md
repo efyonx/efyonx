@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/rocket.gif" alt="Rocket Launch Animation" width="220" />
+  <img src="https://raw.githubusercontent.com/efyonx/efyonx/main/assets/rocket.gif" alt="Rocket Launch Animation" width="220" />
 </p>
 
 <p align="center">
